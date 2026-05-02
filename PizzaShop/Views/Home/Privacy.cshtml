@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold text-uppercase">@ViewData["Title"]</h1>
+                <p class="lead text-muted">Your trust is the most important ingredient in our kitchen.</p>
+            </div>
+
+            <div class="card border-0 shadow-sm p-4 p-md-5">
+                <div class="card-body">
+                    <h4 class="fw-bold text-uppercase mb-3">1. Information We Collect</h4>
+                    <p class="text-muted mb-4">
+                        To provide you with our premium delivery service, we collect essential information when you register or place an order. This includes your name, delivery address, phone number, email address, and order history. 
+                    </p>
+
+                    <h4 class="fw-bold text-uppercase mb-3">2. How We Use Your Data</h4>
+                    <p class="text-muted mb-4">
+                        Your data is strictly utilized to fulfill your orders, provide real-time delivery logistics, and communicate important updates regarding your account. We do not—and will never—sell your personal information to third-party data brokers.
+                    </p>
+
+                    <h4 class="fw-bold text-uppercase mb-3">3. Payment Security</h4>
+                    <p class="text-muted mb-4">
+                        All transactions are secured and encrypted using industry-standard SSL technology. We do not store your raw credit card numbers on our internal databases; all payment processing is handled through secure, PCI-compliant third-party gateways.
+                    </p>
+
+                    <h4 class="fw-bold text-uppercase mb-3">4. Cookies & Authentication</h4>
+                    <p class="text-muted mb-4">
+                        Our application uses standard authentication cookies to securely maintain your login session and remember the items in your cart. We do not employ intrusive cross-site tracking technologies.
+                    </p>
+
+                    <h4 class="fw-bold text-uppercase mb-3">5. Your Rights</h4>
+                    <p class="text-muted mb-5">
+                        You maintain full control over your account. You may request to export your data, update your details via the user dashboard, or request complete account deletion at any time by contacting our support team.
+                    </p>
+
+                    <hr class="mb-4" />
+                    
+                    <div class="text-center">
+                        <p class="small text-muted mb-0">Last updated: @DateTime.Now.ToString("MMMM dd, yyyy")</p>
+                        <p class="small text-muted">For privacy inquiries, contact <a href="mailto:privacy@pizzashop.com" class="text-decoration-none">privacy@pizzashop.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,30 @@
+@model IEnumerable<PizzaShop.Models.Pizza>
+
+@{
+    ViewData["Title"] = "Our Menu";
+}
+
+<div class="text-center mb-5 mt-4">
+    <h1 class="display-4 fw-bold text-uppercase">Artisan Menu</h1>
+    <p class="lead text-muted">Handcrafted and fired to perfection. Select your masterpiece.</p>
+</div>
+
+<div class="row">
+    @foreach (var pizza in Model)
+    {
+        <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="@pizza.ImageUrl" class="card-img-top" alt="@pizza.Name">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">@pizza.Name</h5>
+                    <p class="card-text text-muted small mb-4">@pizza.Description</p>
+                    
+                    <div class="mt-auto">
+                        <h4 class="text-success fw-bold mb-3">$@pizza.Price</h4>
+                        <button class="btn btn-dark w-100 text-uppercase fw-bold rounded-1">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
